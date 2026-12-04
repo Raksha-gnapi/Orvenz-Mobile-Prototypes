@@ -2,7 +2,7 @@
   "name": "Orvenz",
   "short_name": "Orvenz",
   "description": "Orvenz Fleet Manager prototype",
-  "start_url": "./Orvenz%20Mobile%20Prototype.html",
+  "start_url": "./index.html",
   "scope": "./",
   "display": "standalone",
   "orientation": "portrait",
@@ -28,5 +28,5 @@
       "purpose": "maskable"
     }
   ],
-  "id": "./"
+  "id": "./index.html"
 }
